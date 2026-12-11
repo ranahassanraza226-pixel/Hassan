@@ -1,0 +1,44 @@
+<resources>
+    <string name="app_name">Hassan Panel</string>
+    <string name="panel_eyebrow">ADVANCED GAMING UI • DEMO</string>
+    <string name="panel_title">HASSAN VVIP PANEL</string>
+    <string name="panel_subtitle">Visual control panel for video recording</string>
+    <string name="status_ready">Demo interface ready</string>
+    <string name="status_applied">Demo profile active</string>
+    <string name="status_reset">Defaults restored</string>
+    <string name="badge_safe_mode">SAFE MODE</string>
+    <string name="section_visual_options">VISUAL OPTIONS</string>
+
+    <string name="option_aimbot_title">Aimbot</string>
+    <string name="option_aimbot_desc">Visual toggle demonstration</string>
+
+    <string name="option_aim_fov_title">Aim FOV</string>
+    <string name="option_aim_fov_desc">Adjust demo field-of-view value</string>
+    <string name="label_fov_size">FOV SIZE</string>
+
+    <string name="option_enemy_location_title">Enemy Location</string>
+    <string name="option_enemy_location_desc">Mock location indicator only</string>
+
+    <string name="option_silent_aim_title">Silent Aim</string>
+    <string name="option_silent_aim_desc">Visual toggle demonstration</string>
+
+    <string name="option_red_number_title">Red Number</string>
+    <string name="option_red_number_desc">Demo option for your video</string>
+
+    <string name="action_apply_demo">APPLY DEMO</string>
+    <string name="action_reset_panel">RESET PANEL</string>
+
+    <string name="toast_settings_updated">Settings updated ✓</string>
+    <string name="toast_panel_reset">Panel reset ✓</string>
+
+    <string name="disclaimer_note">This is a standalone visual demo for screenshots and videos. It does not connect to Free Fire, track players, change gameplay, or modify game files.</string>
+    <string name="footer_brand">HASSAN VVIP • BUILD</string>
+
+    <string name="cd_brand_emblem">Hassan VVIP Panel emblem</string>
+    <string name="cd_status_indicator">Demo status indicator</string>
+    <string name="cd_aimbot_icon">Aimbot toggle icon</string>
+    <string name="cd_aim_fov_icon">Aim field of view icon</string>
+    <string name="cd_enemy_location_icon">Enemy location icon</string>
+    <string name="cd_silent_aim_icon">Silent aim icon</string>
+    <string name="cd_red_number_icon">Red number icon</string>
+</resources>
